@@ -1,0 +1,3 @@
+2026-05-04 22:32:32,271 - INFO - Application started
+2026-05-04 22:32:32,271 - WARNING - This log goes into std_app.log file
+2026-05-04 22:32:32,271 - ERROR - This is an error message

@@ -1,0 +1,2 @@
+Hello from data.txt
+This is a test file for loggings

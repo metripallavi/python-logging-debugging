@@ -1,0 +1,6 @@
+2026-05-04 15:12:52.476 | INFO     | __main__:<module>:9 - App started
+2026-05-04 15:12:52.476 | INFO     | __main__:divide:6 - Dividing 10 by 0
+2026-05-04 15:12:52.476 | ERROR    | __main__:<module>:15 - An error occurred: division by zero
+2026-05-04 15:12:59.824 | INFO     | __main__:<module>:9 - App started
+2026-05-04 15:12:59.824 | INFO     | __main__:divide:6 - Dividing 10 by 0
+2026-05-04 15:12:59.824 | ERROR    | __main__:<module>:15 - An error occurred: division by zero
